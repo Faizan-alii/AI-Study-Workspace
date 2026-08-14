@@ -1,0 +1,66 @@
+{
+  "77913db1-e716-4d42-ab3a-e0069d4c6f7f": {
+    "id": "77913db1-e716-4d42-ab3a-e0069d4c6f7f",
+    "quizId": "e076ac96-4b90-4d31-84a0-5aff0809c56e",
+    "documentId": "99774112-fc17-495d-a385-c2d57b0704f1",
+    "answers": [
+      {
+        "questionIndex": 0,
+        "correct": false
+      },
+      {
+        "questionIndex": 1,
+        "correct": false
+      },
+      {
+        "questionIndex": 2,
+        "correct": false
+      },
+      {
+        "questionIndex": 3,
+        "correct": false
+      },
+      {
+        "questionIndex": 4,
+        "correct": false
+      },
+      {
+        "questionIndex": 5,
+        "correct": false
+      },
+      {
+        "questionIndex": 6,
+        "correct": false
+      },
+      {
+        "questionIndex": 7,
+        "correct": false
+      },
+      {
+        "questionIndex": 8,
+        "correct": false
+      },
+      {
+        "questionIndex": 9,
+        "correct": false
+      }
+    ],
+    "scorePercent": 0,
+    "correctCount": 0,
+    "totalCount": 10,
+    "strongTopics": [],
+    "weakTopics": [
+      "Levels of Product",
+      "Consumer Product Classifications",
+      "Industrial Product Classification",
+      "Service Marketing Characteristics",
+      "Product Mix Decisions",
+      "Product Quality Dimensions",
+      "Social Marketing Definition",
+      "Product Line Decisions",
+      "IKEA Brand Strategy",
+      "Product Style and Design"
+    ],
+    "completedAt": "2026-08-13T20:22:19.036Z"
+  }
+}

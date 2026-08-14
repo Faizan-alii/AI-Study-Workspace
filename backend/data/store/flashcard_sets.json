@@ -1,0 +1,211 @@
+{
+  "a8f63c08-55a8-47c1-8ac8-b6c023a1f473": {
+    "id": "a8f63c08-55a8-47c1-8ac8-b6c023a1f473",
+    "documentId": "99774112-fc17-495d-a385-c2d57b0704f1",
+    "documentTitle": "chp 8 BUILDING CUSTOMER VALUE",
+    "topic": null,
+    "createdAt": "2026-08-13T20:20:28.177Z",
+    "cards": [
+      {
+        "id": "08830d2b-4610-40bb-9eda-43246904e90e",
+        "front": "What is IKEA's core value proposition?",
+        "back": "IKEA offers leading-edge Scandinavian design at extremely low prices by utilizing flat-pack shipping, customer assembly, and global product sourcing.",
+        "topic": "Marketing Case Studies",
+        "state": "known",
+        "reviewCount": 1,
+        "lastReviewedAt": "2026-08-13T20:20:33.894Z",
+        "nextDueAt": "2026-08-14T20:20:33.894Z"
+      },
+      {
+        "id": "56523072-c420-4b38-a26f-1571bcfac2af",
+        "front": "Why did IKEA founder Ingvar Kamprad use descriptive names for products instead of product codes?",
+        "back": "Kamprad was dyslexic and believed it was easier to remember product names—such as naming beds after Norwegian cities—rather than numerical codes.",
+        "topic": "Marketing Case Studies",
+        "state": "known",
+        "reviewCount": 1,
+        "lastReviewedAt": "2026-08-13T20:20:37.192Z",
+        "nextDueAt": "2026-08-14T20:20:37.192Z"
+      },
+      {
+        "id": "c306b1bd-127b-46a0-844e-c0077afdad0a",
+        "front": "How is a product defined in marketing?",
+        "back": "A product is anything that can be offered to a market for attention, acquisition, use, or consumption that might satisfy a want or need, including physical goods, services, events, persons, and ideas.",
+        "topic": "Product Concepts",
+        "state": "known",
+        "reviewCount": 1,
+        "lastReviewedAt": "2026-08-13T20:20:41.649Z",
+        "nextDueAt": "2026-08-14T20:20:41.649Z"
+      },
+      {
+        "id": "696b8199-5b7c-45e8-995f-cc3fc91c23f9",
+        "front": "What defines a service?",
+        "back": "A service is a form of product consisting of activities, benefits, or satisfactions offered for sale that are essentially intangible and do not result in the ownership of anything.",
+        "topic": "Product Concepts",
+        "state": "known",
+        "reviewCount": 1,
+        "lastReviewedAt": "2026-08-13T20:20:44.240Z",
+        "nextDueAt": "2026-08-14T20:20:44.240Z"
+      },
+      {
+        "id": "103b8eea-09d4-4440-9c00-410f5342d804",
+        "front": "What are the three levels of product and services?",
+        "back": "The three levels are the core customer value, the actual product, and the augmented product.",
+        "topic": "Product Concepts",
+        "state": "known",
+        "reviewCount": 1,
+        "lastReviewedAt": "2026-08-13T20:20:46.600Z",
+        "nextDueAt": "2026-08-14T20:20:46.600Z"
+      },
+      {
+        "id": "b7c8ea7d-e288-4737-a753-a935f66c01f8",
+        "front": "What is meant by the 'core customer value' level of a product?",
+        "back": "Core customer value represents what the buyer is really buying, focusing on the essential problem-solving benefits or basic experience sought by the consumer.",
+        "topic": "Product Concepts",
+        "state": "known",
+        "reviewCount": 1,
+        "lastReviewedAt": "2026-08-13T20:20:48.862Z",
+        "nextDueAt": "2026-08-14T20:20:48.862Z"
+      },
+      {
+        "id": "26f2d61b-6fae-4c31-b065-c250e90a1823",
+        "front": "What constitutes an 'actual product'?",
+        "back": "The actual product is created around the core benefit by developing product features, design, quality level, brand name, and packaging.",
+        "topic": "Product Concepts",
+        "state": "known",
+        "reviewCount": 1,
+        "lastReviewedAt": "2026-08-13T20:20:51.610Z",
+        "nextDueAt": "2026-08-14T20:20:51.610Z"
+      },
+      {
+        "id": "a0c6c0b8-c674-46e5-bdea-eb9fbbcf72e4",
+        "front": "What is an 'augmented product'?",
+        "back": "An augmented product is built around the core benefit and actual product by offering additional services and benefits such as warranties, quick repairs, and customer support.",
+        "topic": "Product Concepts",
+        "state": "known",
+        "reviewCount": 1,
+        "lastReviewedAt": "2026-08-13T20:20:53.794Z",
+        "nextDueAt": "2026-08-14T20:20:53.794Z"
+      },
+      {
+        "id": "f75762fa-85dd-4a6f-a183-0d543e349c70",
+        "front": "What is a convenience product?",
+        "back": "A convenience product is a consumer product or service that customers usually buy frequently, immediately, and with minimal comparison and buying effort.",
+        "topic": "Consumer Product Classifications",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      },
+      {
+        "id": "62b2b64d-a84a-4797-b3e4-1d45f698cbd0",
+        "front": "What is a shopping product?",
+        "back": "A shopping product is a less frequently purchased consumer product that customers compare carefully on suitability, quality, price, and style before buying.",
+        "topic": "Consumer Product Classifications",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      },
+      {
+        "id": "f1d7087b-d333-47f1-b48d-17d21e7ff6a4",
+        "front": "What defines a specialty product?",
+        "back": "A specialty product is a consumer product with unique characteristics or brand identification for which a significant group of buyers is willing to make a special purchase effort.",
+        "topic": "Consumer Product Classifications",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      },
+      {
+        "id": "c876abcc-2452-49ac-90f1-ed54af01f072",
+        "front": "What is an unsought product?",
+        "back": "An unsought product is a consumer product that a buyer either does not know about or knows about but does not normally consider buying, such as life insurance or blood donations.",
+        "topic": "Consumer Product Classifications",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      },
+      {
+        "id": "df1a5ad5-1974-4750-ac09-48bd87440b4a",
+        "front": "What distinguishes an industrial product from a consumer product?",
+        "back": "The distinction is based on the purpose for purchase: industrial products are bought for further processing or use in conducting a business, whereas consumer products are bought for personal consumption.",
+        "topic": "Product Classifications",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      },
+      {
+        "id": "c653a4d9-0e40-4af5-a487-599407ab762a",
+        "front": "What is social marketing?",
+        "back": "Social marketing is the use of traditional business marketing concepts and tools to encourage behaviors that create individual and societal well-being.",
+        "topic": "Marketing Strategies",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      },
+      {
+        "id": "4f220d2a-6722-4037-8879-a100ad07a6a0",
+        "front": "What is the difference between performance quality and conformance quality?",
+        "back": "Performance quality refers to a product's ability to perform its functions at a specific level, while conformance quality refers to freedom from defects and consistency in delivering a targeted performance level.",
+        "topic": "Product Decisions",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      },
+      {
+        "id": "0fb853bc-1a62-4031-946d-9367808066e4",
+        "front": "How does product style differ from product design?",
+        "back": "Style simply describes the visual appearance of a product, whereas design goes deeper to contribute directly to the product's functionality, usability, and user experience.",
+        "topic": "Product Decisions",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      },
+      {
+        "id": "ada334a8-7b81-44af-a254-109e8923c3e3",
+        "front": "How is a brand defined?",
+        "back": "A brand is a name, term, sign, symbol, design, or combination of these that identifies the maker or seller of a product or service and differentiates it from competitors.",
+        "topic": "Branding Strategy",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      },
+      {
+        "id": "52a8316e-94f6-4c4c-b3c1-b230c040c974",
+        "front": "What is a product line?",
+        "back": "A product line is a group of products that are closely related because they function in a similar manner, are sold to the same customer groups, or fall within similar price ranges.",
+        "topic": "Product Line Decisions",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      },
+      {
+        "id": "0a6c7598-3ad7-477b-88b7-2e9dd45f59ef",
+        "front": "What is the difference between product line filling and product line stretching?",
+        "back": "Product line filling adds more items within the present range of the line, while product line stretching extends the line beyond its current upper or lower boundaries.",
+        "topic": "Product Line Decisions",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      },
+      {
+        "id": "5db980fd-072c-49f9-92f6-b676a05b39b0",
+        "front": "What is product mix width?",
+        "back": "Product mix width refers to the total number of different product lines that a particular company carries.",
+        "topic": "Product Mix Decisions",
+        "state": "unseen",
+        "reviewCount": 0,
+        "lastReviewedAt": null,
+        "nextDueAt": null
+      }
+    ]
+  }
+}

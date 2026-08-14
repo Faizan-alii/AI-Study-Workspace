@@ -1,0 +1,406 @@
+{
+  "7ea4baec-a04c-4fd0-966d-fb66f8538cde": {
+    "id": "7ea4baec-a04c-4fd0-966d-fb66f8538cde",
+    "createdAt": "2026-08-13T20:23:32.244Z",
+    "hoursPerDay": 3,
+    "confidence": "medium",
+    "subject": "Programming Fundamentals",
+    "examDate": "2026-08-31",
+    "days": [
+      {
+        "date": "2026-08-13",
+        "label": "Day 1: Pointers Fundamentals",
+        "tasks": [
+          {
+            "title": "Learn Pointer Basics, Memory Addresses, & Syntax",
+            "type": "learn",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "pointers"
+          },
+          {
+            "title": "Practice Pointer Dereferencing and Variable Mapping",
+            "type": "learn",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "pointers"
+          },
+          {
+            "title": "Basic Code Tracing Exercises with Pointers",
+            "type": "revision",
+            "durationMinutes": 40,
+            "priority": "medium",
+            "topic": "pointers"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-14",
+        "label": "Day 2: Conditional Logic (If-Else)",
+        "tasks": [
+          {
+            "title": "Learn If-Else, Else-If Chains, and Nested Conditions",
+            "type": "learn",
+            "durationMinutes": 60,
+            "priority": "medium",
+            "topic": "ifelse"
+          },
+          {
+            "title": "Learn Logical Operators and Short-Circuit Evaluation",
+            "type": "learn",
+            "durationMinutes": 50,
+            "priority": "medium",
+            "topic": "ifelse"
+          },
+          {
+            "title": "Practice Solving Conditional Flowchart Problems",
+            "type": "revision",
+            "durationMinutes": 40,
+            "priority": "medium",
+            "topic": "ifelse"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-15",
+        "label": "Day 3: Control Flow with Loops",
+        "tasks": [
+          {
+            "title": "Learn For Loops, While Loops, and Do-While Structure",
+            "type": "learn",
+            "durationMinutes": 60,
+            "priority": "medium",
+            "topic": "loops"
+          },
+          {
+            "title": "Learn Nested Loops and Loop Statements (Break/Continue)",
+            "type": "learn",
+            "durationMinutes": 50,
+            "priority": "medium",
+            "topic": "loops"
+          },
+          {
+            "title": "Practice Pattern Printing and Iterative Logic",
+            "type": "revision",
+            "durationMinutes": 50,
+            "priority": "medium",
+            "topic": "loops"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-16",
+        "label": "Day 4: Pointers with Arrays",
+        "tasks": [
+          {
+            "title": "Learn Pointer Arithmetic and Array Index Relationship",
+            "type": "learn",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "pointers"
+          },
+          {
+            "title": "Practice Array Traversal using Pointer Arithmetic",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "pointers"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-17",
+        "label": "Day 5: Combining Loops and If-Else",
+        "tasks": [
+          {
+            "title": "Learn Integrated Patterns: Filtering and Searching in Loops",
+            "type": "learn",
+            "durationMinutes": 60,
+            "priority": "medium",
+            "topic": "loops"
+          },
+          {
+            "title": "Practice Solving Array Search and Condition Problems",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "medium",
+            "topic": "ifelse"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-18",
+        "label": "Day 6: Pointers and Functions",
+        "tasks": [
+          {
+            "title": "Learn Pass-by-Value vs. Pass-by-Reference",
+            "type": "learn",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "pointers"
+          },
+          {
+            "title": "Practice Function Calls with Pointer Parameters",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "pointers"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-19",
+        "label": "Day 7: First Self-Assessment Quiz",
+        "tasks": [
+          {
+            "title": "Mid-Point Knowledge Check Quiz",
+            "type": "quiz",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "mixed"
+          },
+          {
+            "title": "Review Quiz Errors & Re-verify Solutions",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "mixed"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-20",
+        "label": "Day 8: Deep Dive into Loop Edge Cases",
+        "tasks": [
+          {
+            "title": "Learn Infinite Loops, Off-by-One Errors, and Loop Invariants",
+            "type": "learn",
+            "durationMinutes": 50,
+            "priority": "medium",
+            "topic": "loops"
+          },
+          {
+            "title": "Practice Hand-Tracing Complex Loop Outputs",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "medium",
+            "topic": "loops"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-21",
+        "label": "Day 9: Pointer Traversal with Loops",
+        "tasks": [
+          {
+            "title": "Learn Pointer-based Loop Traversal & String Manipulation",
+            "type": "learn",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "pointers"
+          },
+          {
+            "title": "Practice Memory Diagnostics and Variable Tracing",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "pointers"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-22",
+        "label": "Day 10: Revision - Conditionals & Boolean Logic",
+        "tasks": [
+          {
+            "title": "Review Nested If-Else and Switch Case Optimization",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "medium",
+            "topic": "ifelse"
+          },
+          {
+            "title": "Practice Code Optimization and Refactoring Exercises",
+            "type": "revision",
+            "durationMinutes": 50,
+            "priority": "medium",
+            "topic": "ifelse"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-23",
+        "label": "Day 11: Dynamic Memory & Null Pointers",
+        "tasks": [
+          {
+            "title": "Learn Null Pointers, Dynamic Allocation, and Safety",
+            "type": "learn",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "pointers"
+          },
+          {
+            "title": "Practice Debugging Memory Leaks and Invalid Memory Access",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "pointers"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-24",
+        "label": "Day 12: Integrated Problem Solving",
+        "tasks": [
+          {
+            "title": "Practice Mixed Problems (Loops + If-Else + Pointers)",
+            "type": "revision",
+            "durationMinutes": 90,
+            "priority": "high",
+            "topic": "mixed"
+          },
+          {
+            "title": "Review Common Exam Pitfalls in Integrated Code Snippets",
+            "type": "revision",
+            "durationMinutes": 45,
+            "priority": "medium",
+            "topic": "mixed"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-25",
+        "label": "Day 13: Loop Refinement & Trace Diagnostics",
+        "tasks": [
+          {
+            "title": "Review Complex Loop Patterns and Sentinel Loops",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "medium",
+            "topic": "loops"
+          },
+          {
+            "title": "Practice Hand-Tracing Code Without an IDE",
+            "type": "revision",
+            "durationMinutes": 50,
+            "priority": "medium",
+            "topic": "loops"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-26",
+        "label": "Day 14: Comprehensive Pre-Exam Mock Test",
+        "tasks": [
+          {
+            "title": "Timed Mock Exam (Loops, If-Else, Pointers)",
+            "type": "quiz",
+            "durationMinutes": 90,
+            "priority": "high",
+            "topic": "mixed"
+          },
+          {
+            "title": "In-Depth Review of Mock Exam Performance",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "mixed"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-27",
+        "label": "Day 15: Target Weak Areas",
+        "tasks": [
+          {
+            "title": "Focused Review on Weakest Topics from Mock Exam",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "high",
+            "topic": "pointers"
+          },
+          {
+            "title": "Targeted Drills on Logical Conditions & Edge Cases",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "medium",
+            "topic": "ifelse"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-28",
+        "label": "Day 16: Final Self-Test & Speed Practice",
+        "tasks": [
+          {
+            "title": "Short Timed Practice Quiz",
+            "type": "quiz",
+            "durationMinutes": 45,
+            "priority": "high",
+            "topic": "mixed"
+          },
+          {
+            "title": "Review Syntax Rules, Operator Precedence, & Pointer Maps",
+            "type": "revision",
+            "durationMinutes": 60,
+            "priority": "medium",
+            "topic": "pointers"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-29",
+        "label": "Day 17: Full Master Review",
+        "tasks": [
+          {
+            "title": "Review Summary Notes for Loops and Conditionals",
+            "type": "revision",
+            "durationMinutes": 45,
+            "priority": "medium",
+            "topic": "loops"
+          },
+          {
+            "title": "Review Pointer Rules, Addresses, and Reference Diagrams",
+            "type": "revision",
+            "durationMinutes": 45,
+            "priority": "high",
+            "topic": "pointers"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-30",
+        "label": "Day 18: Light Review & Relax",
+        "tasks": [
+          {
+            "title": "Light Concept & Formula Flashcards Review",
+            "type": "revision",
+            "durationMinutes": 45,
+            "priority": "low",
+            "topic": "mixed"
+          },
+          {
+            "title": "Relaxation and Exam Mindset Preparation",
+            "type": "rest",
+            "durationMinutes": 30,
+            "priority": "low",
+            "topic": "general"
+          }
+        ]
+      },
+      {
+        "date": "2026-08-31",
+        "label": "Day 19: Exam Day",
+        "tasks": [
+          {
+            "title": "Quick 20-Minute Syntax & Key Tip Scan",
+            "type": "revision",
+            "durationMinutes": 20,
+            "priority": "low",
+            "topic": "mixed"
+          }
+        ]
+      }
+    ]
+  }
+}

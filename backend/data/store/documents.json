@@ -1,0 +1,34 @@
+{
+  "e6a5055e-7c39-48b8-85cb-5c9d053e66db": {
+    "id": "e6a5055e-7c39-48b8-85cb-5c9d053e66db",
+    "title": "chap 7 CUSTOMER VALE DRIVEN MARKETING STRATEGY",
+    "fileName": "chap 7 CUSTOMER VALE DRIVEN MARKETING STRATEGY.pdf",
+    "storedFileName": "679110f1-ca3a-4b8f-b3aa-b1806afb4580.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 7423683,
+    "status": "ready",
+    "statusMessage": null,
+    "pageCount": 30,
+    "wordCount": 21659,
+    "chunkCount": 34,
+    "createdAt": "2026-08-13T10:52:28.965Z",
+    "updatedAt": "2026-08-13T10:52:30.316Z",
+    "error": null
+  },
+  "99774112-fc17-495d-a385-c2d57b0704f1": {
+    "id": "99774112-fc17-495d-a385-c2d57b0704f1",
+    "title": "chp 8 BUILDING CUSTOMER VALUE",
+    "fileName": "chp 8 BUILDING CUSTOMER VALUE.pdf",
+    "storedFileName": "cb3560fc-9765-4edd-a3fb-258215c2ab0a.pdf",
+    "mimeType": "application/pdf",
+    "sizeBytes": 7238784,
+    "status": "ready",
+    "statusMessage": null,
+    "pageCount": 36,
+    "wordCount": 25530,
+    "chunkCount": 37,
+    "createdAt": "2026-08-13T20:18:15.194Z",
+    "updatedAt": "2026-08-13T20:18:22.313Z",
+    "error": null
+  }
+}

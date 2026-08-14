@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  body {
+    @apply bg-canvas text-ink-900;
+  }
+  ::selection {
+    @apply bg-accent-subtle text-accent-text;
+  }
+  :focus-visible {
+    outline: 2px solid #5B6B47;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}
+
+@layer utilities {
+  .stat-figure {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+  }
+
+  /* Applied once on the AppShell content wrapper for a subtle page-entrance
+     transition between route changes. */
+  .page-enter {
+    animation: fade-in 0.22s ease-out, slide-up 0.22s ease-out;
+  }
+
+  /* Reusable hover-lift for clickable panels (document rows, continue-studying,
+     recommended actions) — small elevation + shadow, no glow. */
+  .hover-lift {
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.2s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.2s ease;
+  }
+  .hover-lift:hover {
+    transform: translateY(-1px);
+  }
+
+  /* Reusable press feedback for buttons/chips. */
+  .press-feedback {
+    transition: transform 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .press-feedback:active {
+    transform: scale(0.97);
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: #CFC1A6;
+    border-radius: 999px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .prose-reading {
+    max-width: 68ch;
+  }
+
+  .flip-card {
+    perspective: 1400px;
+  }
+  .flip-card-inner {
+    transform-style: preserve-3d;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .flip-card-inner.is-flipped {
+    transform: rotateY(180deg);
+  }
+  .flip-card-face {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  .flip-card-back {
+    transform: rotateY(180deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .flip-card-inner {
+    transition: none !important;
+  }
+}
+
+@layer components {
+  .skeleton {
+    @apply relative overflow-hidden bg-surface-muted rounded-md;
+  }
+  .skeleton::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(
+      90deg,
+      rgba(253, 251, 246, 0) 0,
+      rgba(253, 251, 246, 0.7) 50%,
+      rgba(253, 251, 246, 0) 100%
+    );
+    background-size: 800px 100%;
+    animation: shimmer 1.8s ease-in-out infinite;
+  }
+
+  /* Faint paper-grain texture for special surfaces (hero panel, flashcards) —
+     applied as a background-image so it never interferes with text contrast. */
+  .paper-grain {
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(42, 36, 28, 0.035) 1px, transparent 0);
+    background-size: 14px 14px;
+  }
+}

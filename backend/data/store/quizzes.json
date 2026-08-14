@@ -1,0 +1,166 @@
+{
+  "e076ac96-4b90-4d31-84a0-5aff0809c56e": {
+    "id": "e076ac96-4b90-4d31-84a0-5aff0809c56e",
+    "documentId": "99774112-fc17-495d-a385-c2d57b0704f1",
+    "documentTitle": "chp 8 BUILDING CUSTOMER VALUE",
+    "title": "Products, Services, and Brands Quiz",
+    "questions": [
+      {
+        "type": "mcq",
+        "question": "According to the three levels of product model, which level combines brand name, features, design, quality level, and packaging to deliver the core customer value?",
+        "options": [
+          "Core customer value",
+          "Actual product",
+          "Augmented product",
+          "Pure service"
+        ],
+        "correctAnswer": 1,
+        "correctAnswers": null,
+        "explanation": "At the second level, product planners turn core benefits into an actual product by developing product features, design, quality level, a brand name, and packaging.",
+        "difficulty": "medium",
+        "topic": "Levels of Product"
+      },
+      {
+        "type": "mcq",
+        "question": "Which category of consumer products is characterized by strong brand preference, high customer loyalty, special purchase effort, low price sensitivity, and exclusive distribution?",
+        "options": [
+          "Convenience products",
+          "Shopping products",
+          "Specialty products",
+          "Unsought products"
+        ],
+        "correctAnswer": 2,
+        "correctAnswers": null,
+        "explanation": "Specialty products are consumer products with unique characteristics or brand identifications for which buyers are willing to make a special purchase effort, featuring exclusive distribution and low price sensitivity.",
+        "difficulty": "medium",
+        "topic": "Consumer Product Classifications"
+      },
+      {
+        "type": "true_false",
+        "question": "The distinction between a consumer product and an industrial product is based primarily on the physical characteristics and manufacturing complexity of the item.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 1,
+        "correctAnswers": null,
+        "explanation": "The distinction between a consumer product and an industrial product is based on the purpose for which the product is purchased (e.g., home lawn care vs. landscaping business), not its physical characteristics.",
+        "difficulty": "medium",
+        "topic": "Industrial Product Classification"
+      },
+      {
+        "type": "multiple_select",
+        "question": "Which of the following are among the four special characteristics that affect the marketing of services according to the study material? (Select all that apply)",
+        "options": [
+          "Service intangibility",
+          "Service variability",
+          "Service durability",
+          "Service inseparability"
+        ],
+        "correctAnswer": 0,
+        "correctAnswers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "The four service characteristics identified in the material are intangibility, inseparability, variability, and perishability. Durability is not one of them.",
+        "difficulty": "medium",
+        "topic": "Service Marketing Characteristics"
+      },
+      {
+        "type": "mcq",
+        "question": "In product mix decisions, what dimension refers specifically to the total number of items a company carries within its product lines?",
+        "options": [
+          "Product mix width",
+          "Product mix length",
+          "Product mix depth",
+          "Product mix consistency"
+        ],
+        "correctAnswer": 1,
+        "correctAnswers": null,
+        "explanation": "Product mix length refers to the total number of items a company carries within its product lines, whereas width refers to the number of lines and depth refers to versions of each product.",
+        "difficulty": "medium",
+        "topic": "Product Mix Decisions"
+      },
+      {
+        "type": "mcq",
+        "question": "When defining product quality, freedom from defects and consistency in delivering a targeted level of performance is known as:",
+        "options": [
+          "Performance quality",
+          "Conformance quality",
+          "Product style",
+          "Augmented quality"
+        ],
+        "correctAnswer": 1,
+        "correctAnswers": null,
+        "explanation": "Beyond performance quality level, high quality also means high levels of quality consistency, which is defined as conformance quality (freedom from defects and consistency).",
+        "difficulty": "medium",
+        "topic": "Product Quality Dimensions"
+      },
+      {
+        "type": "mcq",
+        "question": "How does the study material define social marketing?",
+        "options": [
+          "Marketing conducted exclusively across digital social platforms like Twitter and Facebook",
+          "The use of traditional business marketing concepts and tools to encourage behaviors that create individual and societal well-being",
+          "Marketing targeted specifically at public sector organizations and non-profits",
+          "Public relations efforts designed to recover from brand image issues"
+        ],
+        "correctAnswer": 1,
+        "correctAnswers": null,
+        "explanation": "Social marketing is defined as using traditional business marketing concepts and tools to encourage behaviors that will create individual and societal well-being.",
+        "difficulty": "medium",
+        "topic": "Social Marketing Definition"
+      },
+      {
+        "type": "true_false",
+        "question": "Product line filling occurs when a company lengthens its product line beyond its current range by adding lower-end or higher-end models.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "correctAnswer": 1,
+        "correctAnswers": null,
+        "explanation": "Lengthening a line beyond its current range is product line stretching. Product line filling involves adding more items within the present range of the line.",
+        "difficulty": "medium",
+        "topic": "Product Line Decisions"
+      },
+      {
+        "type": "multiple_select",
+        "question": "According to the study material, which of the following operational choices contribute to IKEA's ability to offer low prices and high value? (Select all that apply)",
+        "options": [
+          "Shipping most items flat-packed/boxed to require customer home assembly",
+          "Locating stores an average of 25 miles from city centers to reduce land costs and taxes",
+          "Sourcing exclusively from a single long-term global supplier",
+          "Setting target selling prices first and challenging designers to create products for that price"
+        ],
+        "correctAnswer": 0,
+        "correctAnswers": [
+          0,
+          1,
+          3
+        ],
+        "explanation": "IKEA keeps costs low by flat-packing items for customer assembly, placing stores ~25 miles outside city centers, and target-pricing before designing. IKEA sources from multiple companies worldwide rather than a single supplier.",
+        "difficulty": "medium",
+        "topic": "IKEA Brand Strategy"
+      },
+      {
+        "type": "mcq",
+        "question": "Which statement accurately describes the difference between product style and product design?",
+        "options": [
+          "Style contributes directly to product utility, while design strictly concerns visual aesthetics.",
+          "Design is a superficial concept, whereas style goes to the core specifications of the item.",
+          "Style describes the appearance of a product, while design goes deeper to contribute to a product's usefulness as well as its looks.",
+          "Style and design are synonymous terms used interchangeably in product attribute decisions."
+        ],
+        "correctAnswer": 2,
+        "correctAnswers": null,
+        "explanation": "Style simply describes the appearance of a product without necessarily improving performance, while design goes to the very heart of a product, contributing to usefulness as well as looks.",
+        "difficulty": "medium",
+        "topic": "Product Style and Design"
+      }
+    ],
+    "difficulty": "medium",
+    "createdAt": "2026-08-13T20:21:27.149Z"
+  }
+}
